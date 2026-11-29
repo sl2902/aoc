@@ -1,4 +1,4 @@
-# https://adventofcode.com/2026/day/12
+# https://adventofcode.com/2026/day/11
 from aocd import get_data
 
 def update_acc(op, operand, op_pos, acc):
